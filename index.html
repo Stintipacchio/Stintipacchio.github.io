@@ -1,451 +1,269 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Andrea Loretti</title>
-  <meta name="description" content="Personal webpage for Andrea Loretti">
-  
+  <meta name="description" content="Personal webpage for Andrea Loretti: AI Engineer and XR researcher.">
+
   <!-- Social Media Preview -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Personal webpage for Andrea Loretti">
   <meta name="twitter:description" content="Personal webpage for Andrea Loretti">
-  <meta property="og:title" content="Personal webpage for Andrea Loretti" />
-  <meta property="og:description" content="Personal webpage for Andrea Loretti" />
-  
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Nunito:300,400,400i,600" rel="stylesheet">
-  
-  <!-- Bootstrap + CSS -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link 
-    rel="stylesheet" 
-    href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" 
-    integrity="sha384-JcD2Gh..." 
-    crossorigin="anonymous"
-  >
-  <link rel="stylesheet" href="css/style.css">
-  
-  <!-- Font Awesome Icons -->
-  <script defer src="https://use.fontawesome.com/releases/v5.1.1/js/solid.js"></script>
-  <script defer src="https://use.fontawesome.com/releases/v5.1.1/js/brands.js"></script>
-  <script defer src="https://use.fontawesome.com/releases/v5.1.1/js/fontawesome.js"></script>
-  
-  <!-- Dark Mode & Styling -->
-  <style>
-    .dark-mode {
-      background-color: #2c2c2c !important;
-      color: #f1f1f1 !important;
-    }
-    .dark-mode a {
-      color: #f1f1f1 !important;
-      border-bottom-color: #f1f1f1 !important;
-    }
-    .dark-mode h1, .dark-mode h2, .dark-mode h3,
-    .dark-mode h4, .dark-mode h5, .dark-mode h6 {
-      color: #f1f1f1 !important;
-    }
-    .dark-mode p, .dark-mode li, .dark-mode span {
-      color: #f1f1f1 !important;
-    }
-    .dark-mode .header, .dark-mode .footer {
-      background-color: #333333 !important;
-    }
-    .dark-mode .grey {
-      background-color: #3a3a3a !important;
-      color: #f1f1f1 !important;
-    }
-    .dark-mode .highlight_link {
-      border-bottom-color: #c8622c !important;
-    }
-    .highlight_link:hover {
-      color: #c8622c !important;
-      border-bottom-color: #c8622c !important;
-    }
-    .highlight_link i {
-      margin-right: 0.3em;
-    }
-  </style>
-</head>
+  <meta property="og:title" content="Personal webpage for Andrea Loretti">
+  <meta property="og:description" content="Personal webpage for Andrea Loretti">
 
-<body class="loading ajax-loading dark-mode" data-site-url="#" data-page-url="/">
-  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
   <!-- Header -->
-  <header class="header">
-    <div class="container-fluid">
-      <div class="row">
-        <a href="index.html" class="header__title col-xm-12 col-md-2 col-lg-5">
-          <span>Andrea&nbsp;Loretti</span>
-        </a>
-        <ul class="menu__list col-xm-12 col-md-10 col-lg-5 d-flex justify-content-end align-items-center">
-          <li>
-            <button id="darkModeToggle" class="btn btn-outline-light" type="button">
-              <i class="fas fa-sun"></i>
-            </button>
-          </li>
-        </ul>
-      </div>
-    </div>
+  <header class="site-header">
+    <a class="brand" href="#top">Andrea&nbsp;Loretti</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="mailto:a.loretti@unibo.it">Contact</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+    </button>
   </header>
 
-  <!-- Loader -->
-  <div class="loader">
-    <svg width="120" height="30" viewBox="0 0 120 30">
-      <circle cx="15" cy="15" r="15">
-        <animate attributeName="r" from="15" to="15" begin="0s" dur="0.8s" values="15;9;15" repeatCount="indefinite"/>
-        <animate attributeName="fill-opacity" from="1" to="1" begin="0s" dur="0.8s" values="1;.5;1" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="60" cy="15" r="9" fill-opacity="0.3">
-        <animate attributeName="r" from="9" to="9" begin="0s" dur="0.8s" values="9;15;9" repeatCount="indefinite"/>
-        <animate attributeName="fill-opacity" from="0.5" to="0.5" begin="0s" dur="0.8s" values=".5;1;.5" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="105" cy="15" r="15">
-        <animate attributeName="r" from="15" to="15" begin="0s" dur="0.8s" values="15;9;15" repeatCount="indefinite"/>
-        <animate attributeName="fill-opacity" from="1" to="1" begin="0s" dur="0.8s" values="1;.5;1" repeatCount="indefinite"/>
-      </circle>
-    </svg>
-  </div>
+  <main id="top">
 
-  <!-- Main Content -->
-  <div class="page">
-    <div class="page__content" data-page-title="Andrea Loretti">
-
-      <!-- Intro Section -->
-      <section class="intro container-fluid">
-        <div class="row">
-          <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-            <img src="images/PP.jpg" class="about_img" alt="Profile Photo">
-          </div>
-          <div class="col-xl-5 col-lg-6 col-md-8 col-sm-12 about">
-            <br/>
-            <p>
-              I am an <strong>AI Engineer</strong> at 
-              <a class="highlight_link" href="https://effingo.me/en" target="_blank" rel="noopener noreferrer">Effingo</a>, 
-              an innovative startup at the forefront of <em>AI Fashion Tech</em>. At Effingo, we redefine the boundaries of the digital fashion industry by creating hyper-realistic AI models and up to4K cinematic video content. I work on proprietary technologies focusing on consistent identity management, photorealistic micro-textures, and advanced fabric physics, enabling brands to transcend the limitations of traditional physical photoshoots.
-            </p>
-
-            <p>
-              In this context, I recently led the technological implementation for 
-              <a class="highlight_link" href="https://www.rivieradreamvision.com/" target="_blank" rel="noopener noreferrer">Riviera Dream Vision</a> 
-              in Rimini. We developed an interactive totem for <strong>live virtual try-on</strong>. Unlike traditional Augmented Reality (AR) solutions, this system is powered exclusively by <strong>Generative AI</strong>, allowing users to instantly "wear" high-fashion garments from iconic brands such as Alberta Ferretti, Iceberg, and Moschino with a level of visual fidelity indistinguishable from reality.
-            </p>
-
-            <p>
-              Parallel to my industrial work, I am a researcher at the 
-              <a class="highlight_link" href="https://site.unibo.it/varlab/en" target="_blank" rel="noopener noreferrer">
-                <i class="fas fa-vr-cardboard"></i> Virtual and Augmented Reality Lab (VARLab)
-              </a> 
-              at the University of Bologna, under the supervision of Prof. Gustavo Marfia and Dr. Pasquale Cascarano. My research focuses on Mixed Reality technologies for neurosurgical simulation, aiming to develop immersive systems that enhance both the realism and accessibility of surgical education.
-            </p>
-
-            <p>
-              The scientific impact of this research was recently recognized at the <strong>VRST 2025</strong> (ACM Symposium on Virtual Reality Software and Technology) conference, where our paper, <em>"See It and Hear It: Multimodal Guidance in MR-Based Neurosurgical Simulation for Skill Retention"</em>, was honored with the <strong>Best Paper Award</strong>. This work describes the innovations introduced by the <strong>Neuromix</strong> system, a project developed in collaboration with Bellaria Hospital.
-            </p>
-
-            <p>
-              I hold a Master’s degree in Computer Science from the University of Bologna and a double degree in <em>Intelligent Interactive Systems</em> from the University of Bielefeld. Previously, I earned my Bachelor’s degree in Computer Science at the University of Bologna, where I developed a software monitoring dashboard as my thesis project.
-            </p>
-
-            <p>
-              Beyond my technical and academic roles, I am actively involved in digital transformation education. Between May and June 2025, as part of the <strong>PNRR projects (Mission 4 – DM 66/2023)</strong>, I conducted specialized training courses on <strong>"Cybersecurity and cyberbullying prevention"</strong> at Comprehensive School 4 in Bologna. My professional background also includes extensive experience in system administration.
-            </p>
-            <div class="link">
-              <h6>
-                <a class="highlight_link" href="files/CV_ENG.pdf" target="_blank" rel="noopener noreferrer">
-                  <i class="fas fa-file-pdf"></i> CV
-                </a>
-              </h6>
-              &nbsp;
-              <h6>
-                <a class="highlight_link" href="mailto:a.loretti@unibo.it" target="_blank" rel="noopener noreferrer">
-                  <i class="fas fa-envelope"></i> Contact
-                </a>
-              </h6>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Publications Section -->
-      <section class="listing container-fluid grey" id="research">
-        <h1 class="divider">Publications</h1>
-
-        <!-- Publication 7: Investigating the role of conversational agents -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/Investigating the role of conversational agents in augmented cultural heritage tours.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url('images/Investigating.png');">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>Investigating the Role of Conversational Agents in Augmented Cultural Heritage Tours</h4>
-              <p class="no_margin">Andrea Loretti, Valentine Bernasconi, Pasquale Cascarano, Alessio Troffei, Mengting Lai, Luca Vitale, Andrea Bortolotti, Gustavo Marfia</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>Journal of Big Data 2026 Paper</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/Investigating the role of conversational agents in augmented cultural heritage tours.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://link.springer.com/article/10.1186/s40537-026-01418-4" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 6: Towards the target and not beyond -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/Towards the Target and Not Beyond.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url('images/Towards_the_Target.png');">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>Towards the Target and Not Beyond: 2D vs 3D Visual Aids in MR-Based Neurosurgical Simulation</h4>
-              <p class="no_margin">Pasquale Cascarano, Andrea Loretti, Luca Zanuttini, Alessio Di Pasquale, Shirin Hajahmadi, Daniele Giunchi, Riccardo Bovo, Matteo Martinoni, Gustavo Marfia</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>Virtual Reality 2026 Paper</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/Towards the Target and Not Beyond.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://link.springer.com/article/10.1007/s10055-026-01338-x" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 5: See It and Hear It -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/See It and Hear It.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url('images/See It and Hear It.jpg');">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>See It and Hear It: Multimodal Guidance in MR-Based Neurosurgical Simulation for Skill Retention</h4>
-              <p class="no_margin">Pasquale Cascarano, Andrea Loretti, Luca Zanuttini, Daniele Giunchi, Riccardo Bovo, Shirin Hajahmadi, Giacomo Vallasciani, Matteo Martinoni, Gustavo Marfia</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>VRST 2025 Paper (Honorable Mention)</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/See It and Hear It.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://dl.acm.org/doi/10.1145/3756884.3766034" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 4: CRoCs-XR -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/CRoCs-XR.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url('images/CRoCs-XR.jpg');">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>CRoCs-XR: A Cross-Reality Collaborative Experience for Fashion X-Commerce via Virtual and Augmented Reality</h4>
-              <p class="no_margin">Luca Asunis, Vincenzo Armandi, Lorenzo Stacchio, Pasquale Cascarano, Giulio Augello, Silvano Carradori, Andrea Loretti, Jacopo Meglioraldi, Giacomo Vallasciani, Gustavo Marfia</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>ISMAR-Adjunct 2025 Paper</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/CRoCs-XR.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://ieeexplore.ieee.org/document/11236104" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 3: The Case of Wine Recognition -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/WACV_2025_LLAMA_AWR.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url(images/Fig3_2.jpg);">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>Multi-Modal Large Language Model Driven Augmented Reality Situated Visualization: The Case of Wine Recognition</h4>
-              <p class="no_margin">Vincenzo Armandi, Andrea Loretti, Lorenzo Stacchio, Pasquale Cascarano, Gustavo Marfia</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>WACV 2025 Paper</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/WACV_2025_LLAMA_AWR.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://openaccess.thecvf.com/content/WACV2025W/VISIONDOCS/html/Armandi_Multi-Modal_Large_Language_Model_driven_Augmented_Reality_Situated_Visualization_the_WACVW_2025_paper.html" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 2: Diegetic User Interfaces in Extended Reality for 3D Medical Visualization -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/DICOMandVirtualReality.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url(images/DICOM3.png);">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>Diegetic User Interfaces in Extended Reality for 3D Medical Visualization</h4>
-              <p class="no_margin">Pasquale Cascarano, Andrea Loretti, Alessio Di Pasquale, Shirin Hajahmadi, Giacomo Vallasciani, Luca Zanuttini, Matteo Martinoni, Gustavo Marfia</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>XR Medical Imaging 2024 Paper</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/DICOMandVirtualReality.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://ieeexplore.ieee.org/abstract/document/10896102" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Publication 1: Training Students to Choose Their Agile Practices and Tools -->
-        <article class="listing-post2">
-          <div class="row">
-            <div class="col-xl-3 offset-xl-2 col-lg-4 offset-lg-1 col-md-4 col-sm-12">
-              <a class="listing-post__image" href="files/2023_CSEET.pdf" target="_blank" rel="noopener noreferrer" style="background-image: url(images/madsad.png);">
-                <i class="fas fa-file-pdf"></i>
-              </a>
-            </div>
-            <div class="listing-post__content col-xl-5 col-lg-6 col-md-8 col-sm-12">
-              <h4>Training Students to Choose Their Agile Practices and Tools</h4>
-              <p class="no_margin">Paolo Ciancarini, Andrea Loretti, Marcello Missiroli, Andrea Schinoppi</p>
-              <div class="proceeding">
-                <p class="no_margin"><i>CSEET 2023 Paper</i></p>
-              </div>
-              <div class="link">
-                <h6>
-                  <a class="highlight_link" href="files/2023_CSEET.pdf" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-file-download"></i> Download PDF
-                  </a>
-                </h6>
-                &nbsp;
-                <h6>
-                  <a class="highlight_link" href="https://conf.researchr.org/details/cseet-2023/research/37/Training-students-to-choose-their-agile-practices-and-tools" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-external-link-alt"></i> Website
-                  </a>
-                </h6>
-              </div>
-            </div>
-          </div>
-        </article>
-
-      </section>
-
-      <!-- Footer -->
-      <footer class="footer">
-        <ul class="socials">
-          <li class="socials__item">
-            <a href="https://github.com/Stintipacchio" class="socials__item__link" title="GitHub" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-github" aria-hidden="true"></i>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker">AI Engineer · XR Researcher · PhD Student</p>
+        <h1>Andrea<br>Loretti</h1>
+        <p class="lede">I build generative AI pipelines and immersive XR systems, from hyper-realistic fashion try-on to neurosurgical simulation, and I am a PhD student working on virtual worlds and AI for training.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="files/CV_ENG.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+          <a class="btn" href="mailto:a.loretti@unibo.it">Contact</a>
+          <span class="hero-socials">
+            <a href="https://github.com/Stintipacchio" title="GitHub" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>
             </a>
-          </li>
-          <li class="socials__item">
-            <a href="https://www.linkedin.com/in/andrea-l-309922158/" class="socials__item__link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-linkedin" aria-hidden="true"></i>
+            <a href="https://www.linkedin.com/in/andrea-l-309922158/" title="LinkedIn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1s2.48 1.1 2.48 2.5ZM.2 8h4.6v14.8H.2V8Zm7.4 0h4.4v2h.1c.6-1.2 2.1-2.4 4.3-2.4 4.6 0 5.4 3 5.4 7v8.2h-4.6v-7.3c0-1.7 0-4-2.4-4s-2.8 1.9-2.8 3.9v7.4H7.6V8Z"/></svg>
             </a>
-          </li>
-        </ul>
-        <div class="footer__copyright">
-          <span>© 2026 – Andrea&nbsp;Loretti</span>
+          </span>
         </div>
-      </footer>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/PP.jpg" alt="Profile photo of Andrea Loretti">
+      </figure>
+    </section>
 
+    <!-- Highlights strip -->
+    <div class="strip" aria-label="Highlights">
+      <span>VRST 2025 Best Paper Award</span>
+      <span>AI Engineer @ Effingo</span>
+      <span>Researcher @ VARLab, UniBo</span>
+      <span>PhD @ UniBo, DAR/VARLab</span>
+      <span>WACV 2025 · ISMAR 2025</span>
     </div>
-  </div>
 
-  <!-- JavaScript -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <script src="js/simples-min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" crossorigin="anonymous"></script>
+    <!-- About -->
+    <section class="section" id="about">
+      <h2 class="section-title"><span>01</span>About</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am an <strong>AI Engineer</strong> at
+            <a href="https://effingo.me/en" target="_blank" rel="noopener noreferrer">Effingo</a>,
+            an innovative startup at the forefront of <em>AI Fashion Tech</em>. At Effingo, we redefine the boundaries of the digital fashion industry by creating hyper-realistic AI models and up to 4K cinematic video content. I work on proprietary technologies focusing on consistent identity management, photorealistic micro-textures, and advanced fabric physics, enabling brands to transcend the limitations of traditional physical photoshoots.
+          </p>
+          <p>
+            In this context, I recently led the technological implementation for
+            <a href="https://www.rivieradreamvision.com/" target="_blank" rel="noopener noreferrer">Riviera Dream Vision</a>
+            in Rimini. We developed an interactive totem for <strong>live virtual try-on</strong>. Unlike traditional Augmented Reality (AR) solutions, this system is powered exclusively by <strong>Generative AI</strong>, allowing users to instantly "wear" high-fashion garments from iconic brands such as Alberta Ferretti, Iceberg, and Moschino with a level of visual fidelity indistinguishable from reality.
+          </p>
+          <p>
+            Parallel to my industrial work, I am a researcher at the
+            <a href="https://site.unibo.it/varlab/en" target="_blank" rel="noopener noreferrer">Virtual and Augmented Reality Lab (VARLab)</a>
+            at the University of Bologna, under the supervision of Prof. Gustavo Marfia and Dr. Pasquale Cascarano. My research focuses on Mixed Reality technologies for neurosurgical simulation, aiming to develop immersive systems that enhance both the realism and accessibility of surgical education.
+          </p>
+          <p>
+            I am also a 42nd-cycle PhD student in Arts, History and Society at the University of Bologna, holding a scholarship for the project <em>"Mondi virtuali e AI per la formazione e l'upskilling"</em>, funded by the European UPRAISE DIGITAL initiative under DAR/VARLab and supervised by Prof. Gustavo Marfia.
+          </p>
+          <p>
+            The scientific impact of this research was recently recognized at the <strong>VRST 2025</strong> (ACM Symposium on Virtual Reality Software and Technology) conference, where our paper, <em>"See It and Hear It: Multimodal Guidance in MR-Based Neurosurgical Simulation for Skill Retention"</em>, was honored with the <strong>Best Paper Award</strong>. This work describes the innovations introduced by the <strong>Neuromix</strong> system, a project developed in collaboration with Bellaria Hospital.
+          </p>
+          <p>
+            I hold a Master's degree in Computer Science from the University of Bologna and a double degree in <em>Intelligent Interactive Systems</em> from the University of Bielefeld. Previously, I earned my Bachelor's degree in Computer Science at the University of Bologna, where I developed a software monitoring dashboard as my thesis project.
+          </p>
+          <p>
+            Beyond my technical and academic roles, I am actively involved in digital transformation education. Between May and June 2025, as part of the <strong>PNRR projects (Mission 4 – DM 66/2023)</strong>, I conducted specialized training courses on <strong>"Cybersecurity and cyberbullying prevention"</strong> at Comprehensive School 4 in Bologna. My professional background also includes extensive experience in system administration.
+          </p>
+        </div>
+        <aside class="about-cards">
+          <div class="mini-card reveal">
+            <h3>Best Paper, VRST 2025</h3>
+            <p>Multimodal guidance in MR-based neurosurgical simulation, with Bellaria Hospital.</p>
+          </div>
+          <div class="mini-card reveal">
+            <h3>Live virtual try-on</h3>
+            <p>Generative-AI totem for Riviera Dream Vision, Rimini: Alberta Ferretti, Iceberg, Moschino.</p>
+          </div>
+          <div class="mini-card reveal">
+            <h3>PNRR training</h3>
+            <p>Cybersecurity and cyberbullying prevention courses, School 4 Bologna, 2025.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-  <!-- Dark Mode Toggle -->
+    <!-- Publications -->
+    <section class="section" id="publications">
+      <h2 class="section-title"><span>02</span>Publications</h2>
+      <div class="pub-grid">
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/Investigating the role of conversational agents in augmented cultural heritage tours.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/Investigating.png" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">Journal of Big Data 2026</span>
+            <h3>Investigating the Role of Conversational Agents in Augmented Cultural Heritage Tours</h3>
+            <p class="authors">Andrea Loretti, Valentine Bernasconi, Pasquale Cascarano, Alessio Troffei, Mengting Lai, Luca Vitale, Andrea Bortolotti, Gustavo Marfia</p>
+            <div class="pub-links">
+              <a href="files/Investigating the role of conversational agents in augmented cultural heritage tours.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://link.springer.com/article/10.1186/s40537-026-01418-4" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/Towards the Target and Not Beyond.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/Towards_the_Target.png" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">Virtual Reality 2026</span>
+            <h3>Towards the Target and Not Beyond: 2D vs 3D Visual Aids in MR-Based Neurosurgical Simulation</h3>
+            <p class="authors">Pasquale Cascarano, Andrea Loretti, Luca Zanuttini, Alessio Di Pasquale, Shirin Hajahmadi, Daniele Giunchi, Riccardo Bovo, Matteo Martinoni, Gustavo Marfia</p>
+            <div class="pub-links">
+              <a href="files/Towards the Target and Not Beyond.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://link.springer.com/article/10.1007/s10055-026-01338-x" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/See It and Hear It.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/See It and Hear It.jpg" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">VRST 2025 · Honorable Mention</span>
+            <h3>See It and Hear It: Multimodal Guidance in MR-Based Neurosurgical Simulation for Skill Retention</h3>
+            <p class="authors">Pasquale Cascarano, Andrea Loretti, Luca Zanuttini, Daniele Giunchi, Riccardo Bovo, Shirin Hajahmadi, Giacomo Vallasciani, Matteo Martinoni, Gustavo Marfia</p>
+            <div class="pub-links">
+              <a href="files/See It and Hear It.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://dl.acm.org/doi/10.1145/3756884.3766034" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/CRoCs-XR.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/CRoCs-XR.jpg" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">ISMAR-Adjunct 2025</span>
+            <h3>CRoCs-XR: A Cross-Reality Collaborative Experience for Fashion X-Commerce via Virtual and Augmented Reality</h3>
+            <p class="authors">Luca Asunis, Vincenzo Armandi, Lorenzo Stacchio, Pasquale Cascarano, Giulio Augello, Silvano Carradori, Andrea Loretti, Jacopo Meglioraldi, Giacomo Vallasciani, Gustavo Marfia</p>
+            <div class="pub-links">
+              <a href="files/CRoCs-XR.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://ieeexplore.ieee.org/document/11236104" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/WACV_2025_LLAMA_AWR.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/Fig3_2.jpg" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">WACV 2025</span>
+            <h3>Multi-Modal Large Language Model Driven Augmented Reality Situated Visualization: The Case of Wine Recognition</h3>
+            <p class="authors">Vincenzo Armandi, Andrea Loretti, Lorenzo Stacchio, Pasquale Cascarano, Gustavo Marfia</p>
+            <div class="pub-links">
+              <a href="files/WACV_2025_LLAMA_AWR.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://openaccess.thecvf.com/content/WACV2025W/VISIONDOCS/html/Armandi_Multi-Modal_Large_Language_Model_driven_Augmented_Reality_Situated_Visualization_the_WACVW_2025_paper.html" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/DICOMandVirtualReality.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/DICOM3.png" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">XR Medical Imaging 2024</span>
+            <h3>Diegetic User Interfaces in Extended Reality for 3D Medical Visualization</h3>
+            <p class="authors">Pasquale Cascarano, Andrea Loretti, Alessio Di Pasquale, Shirin Hajahmadi, Giacomo Vallasciani, Luca Zanuttini, Matteo Martinoni, Gustavo Marfia</p>
+            <div class="pub-links">
+              <a href="files/DICOMandVirtualReality.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://ieeexplore.ieee.org/abstract/document/10896102" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub-card reveal">
+          <a class="pub-thumb" href="files/2023_CSEET.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="images/madsad.png" alt="" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <span class="badge">CSEET 2023</span>
+            <h3>Training Students to Choose Their Agile Practices and Tools</h3>
+            <p class="authors">Paolo Ciancarini, Andrea Loretti, Marcello Missiroli, Andrea Schinoppi</p>
+            <div class="pub-links">
+              <a href="files/2023_CSEET.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+              <a href="https://conf.researchr.org/details/cseet-2023/research/37/Training-students-to-choose-their-agile-practices-and-tools" target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span class="socials">
+      <a href="https://github.com/Stintipacchio" title="GitHub" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/andrea-l-309922158/" title="LinkedIn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1s2.48 1.1 2.48 2.5ZM.2 8h4.6v14.8H.2V8Zm7.4 0h4.4v2h.1c.6-1.2 2.1-2.4 4.3-2.4 4.6 0 5.4 3 5.4 7v8.2h-4.6v-7.3c0-1.7 0-4-2.4-4s-2.8 1.9-2.8 3.9v7.4H7.6V8Z"/></svg>
+      </a>
+    </span>
+    <span>© 2026 Andrea&nbsp;Loretti</span>
+  </footer>
+
   <script>
-    document.getElementById("darkModeToggle").addEventListener("click", function() {
-      document.body.classList.toggle("dark-mode");
-      if(document.body.classList.contains("dark-mode")){
-        this.classList.remove("btn-outline-dark");
-        this.classList.add("btn-outline-light");
-        this.innerHTML = '<i class="fas fa-sun"></i>';
-      } else {
-        this.classList.remove("btn-outline-light");
-        this.classList.add("btn-outline-dark");
-        this.innerHTML = '<i class="fas fa-moon"></i>';
-      }
+    // Theme toggle, persisted
+    const root = document.documentElement;
+    const saved = localStorage.getItem("theme");
+    if (saved) root.setAttribute("data-theme", saved);
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
     });
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
   </script>
-
-  <!-- PDF Click - Page Reload -->
-  <script>
-    const pdfLinks = document.querySelectorAll('a[href$=".pdf"]');
-
-    pdfLinks.forEach(link => {
-      link.addEventListener('click', function(event) {
-        setTimeout(() => {
-          location.reload();
-        }, 500);
-      });
-    });
-  </script>
-
 </body>
 </html>
